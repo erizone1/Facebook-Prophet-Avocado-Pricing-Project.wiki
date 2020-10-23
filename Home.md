@@ -57,3 +57,5 @@ Because this rate can quickly compound due to new products, the model must be ab
 We incorporate trend changes in the growth model by explicitly defining changepoints where the growth rate is allowed to change.
 Suppose there are S changepoints at times sj, j = 1,…,S.
 Prophet defines a vector of rate adjustments;
+
+$e^{i\pi} + 1 = 0$
