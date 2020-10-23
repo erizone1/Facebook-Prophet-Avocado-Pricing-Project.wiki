@@ -34,5 +34,5 @@ Prophet is essentially “framing the forecasting problem as a curve-fitting exe
 The procedure provides two possible trend models for g(t), “a saturating growth model, and a piecewise linear model.”
 
 #### Saturating Growth Model
-If the data suggests promise of saturation — i.e. one is wrestling constraints like: cubed footage, processing power, number of people w/ Internet access— setting growth='logistic' is the move.
+If the data suggests promise of saturation — i.e. one is wrestling constraints like: cubed footage, processing power, number of people w/ Internet access— setting ```growth='logistic'``` is the move.
 Typical modeling of these nonlinear, saturating trends is basically accomplished;
