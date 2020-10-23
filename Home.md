@@ -39,3 +39,21 @@ Typical modeling of these nonlinear, saturating trends is basically accomplished
 
 ![Figure 2](https://miro.medium.com/max/282/1*Y7bCUzRTaKsdPc1JGgdb2A.png)
 
+where:
+* C is the carrying capacity
+* k is the growth rate
+* m is an offset parameter
+
+There are two primary aspects of growth at Facebook (fluctuating carrying capacity and volatile rate of change) that are not captured in this simplified equation, though.
+
+#### Carrying Capacity v. Time
+First, as with many scalable business models carrying capacity is not constant — as “the number of people in the world who have access to the Internet increases, so does the growth ceiling.”
+Accounting for this is done by replacing the fixed capacity C with a time-varying capacity C(t).
+
+#### Rate of change vs time
+
+Second, the market does not allow for stagnant technology. Advances like those seen over the past decade in handheld devices, app development, and global connectivity, virtually ensure that growth rate is not constant.
+Because this rate can quickly compound due to new products, the model must be able to incorporate a varying rate in order to fit historical data.
+We incorporate trend changes in the growth model by explicitly defining changepoints where the growth rate is allowed to change.
+Suppose there are S changepoints at times sj, j = 1,…,S.
+Prophet defines a vector of rate adjustments;
