@@ -24,6 +24,8 @@ where:
 * e(t)   covers idiosyncratic changes not accommodated by the model
 
 In other words, the procedure’s equation can be written: 
+
+
 ![Figure 1](https://miro.medium.com/max/399/1*ou96ceGd-wtOMFXSUl0Dtw.png)
 
  
