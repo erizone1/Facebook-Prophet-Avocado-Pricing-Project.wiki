@@ -22,3 +22,7 @@ where:
 * s(t)   seasonality presents periodic changes (i.e. weekly, monthly, yearly)
 * h(t)   ties in effects of holidays (on potentially irregular schedules ≥ 1 day(s))
 * e(t)   covers idiosyncratic changes not accommodated by the model
+
+In other words, the procedure’s equation can be written:
+
+ 
