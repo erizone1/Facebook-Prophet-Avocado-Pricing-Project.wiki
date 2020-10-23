@@ -35,4 +35,8 @@ The procedure provides two possible trend models for g(t), “a saturating growt
 
 #### Saturating Growth Model
 If the data suggests promise of saturation — i.e. one is wrestling constraints like: cubed footage, processing power, number of people w/ Internet access— setting ```growth='logistic'``` is the move.
-Typical modeling of these nonlinear, saturating trends is basically accomplished;
+Typical modeling of these nonlinear, saturating trends is basically accomplished:
+
+![https://miro.medium.com/max/282/1*Y7bCUzRTaKsdPc1JGgdb2A.png](Figure 2)
+
+
