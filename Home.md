@@ -2,6 +2,14 @@
 
 ## Facebook Prophet
 
+Prophet is open source software released by Facebook's Core Data Science team: [Facebook Research Link](https://research.fb.com/blog/2017/02/prophet-forecasting-at-scale/).
+It implements a procedure for forecasting time series data based on an additive model where non-linear trends are fit with yearly, weekly, daily seasonality plus holiday effects.
+Prophet works best with time series that have strong seasonal effects and several seasons of historical data.
+
+More information can be found on Github: [FB prophet Github Link](https://github.com/facebook/prophet)
+
+
+
 
 2) How does it work? Prophet Equation
 The procedure makes use of a decomposable time series model with three main model components: trend, seasonality, and holidays.
